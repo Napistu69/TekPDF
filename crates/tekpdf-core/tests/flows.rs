@@ -10,7 +10,8 @@ use tekpdf_core::{diagnose, fixtures, forms, model, pages, security};
 fn qpdf_check(name: &str, bytes: &[u8]) {
     let have = Command::new("qpdf").arg("--version").output().map(|o| o.status.success()).unwrap_or(false);
     if !have {
-        assert!(std::env::var("TEKPDF_REQUIRE_QPDF").is_err(), "qpdf is required (TEKPDF_REQUIRE_QPDF is set) but was not found");
+        let required = std::env::var("TEKPDF_REQUIRE_QPDF").map(|v| !v.trim().is_empty()).unwrap_or(false);
+        assert!(!required, "qpdf is required (TEKPDF_REQUIRE_QPDF is set) but was not found");
         eprintln!("qpdf not installed; skipping structural check for {name}");
         return;
     }
