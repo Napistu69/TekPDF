@@ -1,0 +1,9 @@
+{
+  "bundle": {
+    "resources": {
+      "../vendor/pdfium/mac/libpdfium.dylib": "libpdfium.dylib",
+      "../vendor/pdfium/mac/LICENSE-pdfium-binaries.txt": "pdfium-licenses/LICENSE-pdfium-binaries.txt",
+      "../vendor/pdfium/mac/licenses/": "pdfium-licenses/"
+    }
+  }
+}

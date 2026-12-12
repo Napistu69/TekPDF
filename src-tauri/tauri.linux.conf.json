@@ -1,0 +1,9 @@
+{
+  "bundle": {
+    "resources": {
+      "../vendor/pdfium/linux-x64/libpdfium.so": "libpdfium.so",
+      "../vendor/pdfium/linux-x64/LICENSE-pdfium-binaries.txt": "pdfium-licenses/LICENSE-pdfium-binaries.txt",
+      "../vendor/pdfium/linux-x64/licenses/": "pdfium-licenses/"
+    }
+  }
+}

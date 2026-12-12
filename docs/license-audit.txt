@@ -1,0 +1,92 @@
+TekPDF license audit
+
+npm: 112 packages (5 shipped in the app)
+cargo: 499 packages (391 shipped in the app)
+
+Licence metadata corrected after reading the LICENSE file: 0
+
+Problems (GPL/AGPL/LGPL/SSPL, unknown, or a shipped licence outside the allow-list): 0
+
+Forbidden PDF engines (MuPDF, PyMuPDF, Ghostscript, Poppler, Xpdf, pdf_signer) found: 0
+
+Bundled native library:
+PDFium 161.0.8206.0 (chromium/8206) from https://github.com/bblanchon/pdfium-binaries
+  build flags (win-x64/args.gn): JavaScript (V8) off, XFA off
+  pdfium-binaries packaging: MIT
+  PDFium: BSD-3-Clause AND Apache-2.0
+  Abseil: Apache-2.0
+  Anti-Grain Geometry 2.3: BSD-3-Clause
+  Dragonbox: Apache-2.0 WITH LLVM-exception
+  Dragonbox (alternative): BSL-1.0
+  fast_float: MIT
+  FreeType (used under the FreeType License, not the GPL option): FTL
+  HarfBuzz: MIT
+  Highway: Apache-2.0
+  ICU: Unicode-3.0
+  Little CMS: MIT
+  libjpeg-turbo: IJG AND BSD-3-Clause AND Zlib
+  libjpeg (IJG): IJG
+  OpenJPEG: BSD-2-Clause
+  libpng: libpng-2.0
+  LLVM libc: Apache-2.0 WITH LLVM-exception
+  simdutf: Apache-2.0 OR MIT
+  zlib: Zlib
+
+PDFium problems: 0
+
+MPL-2.0 (allowed unchanged, listed in NOTICE): 17
+  npm lightningcss@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-android-arm64@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-darwin-arm64@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-darwin-x64@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-freebsd-x64@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-linux-arm-gnueabihf@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-linux-arm64-gnu@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-linux-arm64-musl@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-linux-x64-gnu@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-linux-x64-musl@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-win32-arm64-msvc@1.33.0  MPL-2.0  [build/dev only]
+  npm lightningcss-win32-x64-msvc@1.33.0  MPL-2.0  [build/dev only]
+  cargo cssparser@0.38.0  MPL-2.0  [shipped]
+  cargo cssparser-macros@0.7.1  MPL-2.0  [shipped]
+  cargo dtoa-short@0.3.5  MPL-2.0  [shipped]
+  cargo option-ext@0.2.0  MPL-2.0  [shipped]
+  cargo selectors@0.41.0  MPL-2.0  [shipped]
+
+Other permissive licences, build/dev tools only (not in the app): 1
+  npm lru-cache@11.6.0  BlueOak-1.0.0
+
+License expressions seen:
+   220  MIT OR Apache-2.0
+   190  MIT
+    65  Apache-2.0 OR MIT
+    18  Zlib OR Apache-2.0 OR MIT
+    18  Unicode-3.0
+    17  MPL-2.0
+    15  Unlicense OR MIT
+    15  MIT/Apache-2.0
+     6  Apache-2.0
+     6  BSD-3-Clause
+     5  Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
+     4  Apache-2.0/MIT
+     3  ISC
+     3  (MIT OR Apache-2.0) AND Unicode-3.0
+     2  BSD-2-Clause
+     2  BSD-3-Clause/MIT
+     2  Zlib
+     2  MIT OR Zlib OR Apache-2.0
+     2  BSD-3-Clause OR Apache-2.0
+     2  BSD-3-Clause OR MIT OR Apache-2.0
+     2  MIT OR Apache-2.0 OR LGPL-2.1-or-later
+     2  MIT OR Apache-2.0 OR Zlib
+     2  Unlicense/MIT
+     1  BlueOak-1.0.0
+     1  0BSD OR MIT OR Apache-2.0
+     1  BSD-3-Clause AND MIT
+     1  Apache-2.0 AND MIT
+     1  CC0-1.0 OR MIT-0 OR Apache-2.0
+     1  (Apache-2.0 OR MIT) AND BSD-3-Clause
+     1  Apache-2.0 / MIT
+     1  Apache-2.0 WITH LLVM-exception
+
+RESULT: PASS - zero GPL/AGPL/LGPL/SSPL, zero unknown, no forbidden PDF engine, PDFium and its parts all permissive, shipped parts all on the allow-list

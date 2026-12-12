@@ -1,0 +1,27 @@
+# Build output and caches (all rebuildable)
+node_modules/
+dist/
+target/
+src-tauri/gen/
+src-tauri/target/
+*.tsbuildinfo
+
+# PDFium is downloaded and SHA-256 checked by scripts/fetch_pdfium.py, never committed
+vendor/pdfium/
+
+# Packaging scratch
+TekPDF-*-windows-portable/
+TekPDF-*-windows-portable.zip
+TekPDF-*-SHA256SUMS.txt
+release/
+
+# Test scratch
+tests/out/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+__pycache__/
