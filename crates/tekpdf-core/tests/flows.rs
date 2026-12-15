@@ -233,7 +233,7 @@ fn hostile_pdf_actions_are_blocked() {
 
 #[test]
 fn diagnose_core_checks_pass() {
-    let conf = r#"{"productName":"TekPDF","version":"0.1.0","app":{"windows":[{"decorations":false,"shadow":false}],"security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data: blob:"}}}"#;
+    let conf = r#"{"productName":"TekPDF","version":"0.1.1","app":{"windows":[{"decorations":false,"shadow":false}],"security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data: blob:"}}}"#;
     let r = diagnose::run("tauri\nlopdf\npdfium-render\n", conf, r#"{"permissions":["core:default"]}"#);
     println!("{}", r.to_text());
     assert!(r.ok);

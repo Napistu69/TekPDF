@@ -6,7 +6,7 @@ import { checkUrl } from "./links";
 import { parseGroups, parsePageList, everyN } from "./pages";
 
 export const isDesktop = typeof window !== "undefined" && "__TAURI_INTERNALS__" in window;
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 export const REPO = "Napistu69/TekPDF";
 export const LINKS = { github: "https://github.com/Napistu69/TekPDF", releases: "https://github.com/Napistu69/TekPDF/releases", overseer: "https://overseer.ae" };
 

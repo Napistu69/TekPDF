@@ -312,7 +312,7 @@ export default function App({ api: given }: { api?: Api }) {
       banners.push(<Banner key="sec" tone="info" onDismiss={() => setDismissed({ ...dismissed, [k("sec")]: true })}><Icon name="shield" /> Protected: TekPDF switched off {info.security.blocked.length || 1} unsafe action(s) in this file ({kinds.join(", ") || "a script (JavaScript)"}). Nothing was run.</Banner>);
     }
   }
-  if (updateNote) banners.push(<Banner key="upd" tone="info" onDismiss={() => setUpdateNote(false)} actions={<button className="btn small" onClick={() => { setUpdateNote(false); setDialog({ kind: "url", url: LINKS.releases }); }}>Open releases page</button>}>You asked to be reminded to check for TekPDF updates (version {"0.1.0"} here).</Banner>);
+  if (updateNote) banners.push(<Banner key="upd" tone="info" onDismiss={() => setUpdateNote(false)} actions={<button className="btn small" onClick={() => { setUpdateNote(false); setDialog({ kind: "url", url: LINKS.releases }); }}>Open releases page</button>}>You asked to be reminded to check for TekPDF updates (version {"0.1.1"} here).</Banner>);
 
   return (
     <div className="app">

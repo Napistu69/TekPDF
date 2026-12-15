@@ -10,9 +10,9 @@ TekPDF is a PDF app for Windows (it also builds for macOS and Linux). It does wh
 
 1. Go to the [Releases page](https://github.com/Napistu69/TekPDF/releases).
 2. Download one of these:
-   - **TekPDF_0.1.0_x64-setup.exe**: the installer. Later versions install over it and your shortcuts keep working. It also offers TekPDF for opening PDF files.
-   - **TekPDF-0.1.0-windows-portable.zip**: no install. Unzip it anywhere and run `TekPDF.exe`. Keep `pdfium.dll` next to it; that's the PDF engine.
-   - **TekPDF-0.1.0-SHA256SUMS.txt**: fingerprints, so you can check the download wasn't changed.
+   - **TekPDF_0.1.1_x64-setup.exe**: the installer. Later versions install over it and your shortcuts keep working. It also offers TekPDF for opening PDF files.
+   - **TekPDF-0.1.1-windows-portable.zip**: no install. Unzip it anywhere and run `TekPDF.exe`. Keep `pdfium.dll` next to it; that's the PDF engine.
+   - **TekPDF-0.1.1-SHA256SUMS.txt**: fingerprints, so you can check the download wasn't changed.
 3. Windows may say "Windows protected your PC" because the app isn't signed with a paid certificate. Click **More info → Run anyway**.
 
 TekPDF uses Microsoft Edge WebView2, which is already part of Windows 10 and 11. It looks sharp on 4K screens at any scaling (125%, 150%, 200%).
