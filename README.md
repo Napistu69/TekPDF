@@ -4,6 +4,8 @@
 
 TekPDF is a PDF app for Windows (it also builds for macOS and Linux). It does what you'd use Adobe Acrobat, Foxit or PDF-XChange for, without the subscription, the watermark or the tracking. It never connects to the internet, and it never runs the scripts some PDFs carry.
 
+![TekPDF in the Ember theme: the start screen with Open a PDF and Merge PDFs](docs/screenshots/tekpdf-ember.png)
+
 ## Install (Windows)
 
 1. Go to the [Releases page](https://github.com/Napistu69/TekPDF/releases).

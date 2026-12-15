@@ -3,6 +3,8 @@
 All notable changes to TekPDF. Versions follow [Semantic Versioning](https://semver.org).
 
 ## Unreleased (proposed 0.1.1)
+
+- README shows a real screenshot of the app (Ember theme).
 - No MPL-2.0 code ships: option-ext is replaced by an MIT version in patches/option-ext (as in TekWave 0.2); the licence audit now counts only what is compiled into the app. The release step skips quietly when the release already exists.
 
 ## [0.1.0] - 2026-12-12
