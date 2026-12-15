@@ -6,6 +6,7 @@ All notable changes to TekPDF. Versions follow [Semantic Versioning](https://sem
 
 - README shows a real screenshot of the app (Ember theme).
 - No MPL-2.0 code ships: option-ext is replaced by an MIT version in patches/option-ext (as in TekWave 0.2); the licence audit now counts only what is compiled into the app. The release step skips quietly when the release already exists.
+- Jungle theme accent changed to #55FF00 (was #005500); other Jungle colours unchanged.
 
 ## [0.1.0] - 2026-12-12
 

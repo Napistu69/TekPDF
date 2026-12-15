@@ -8,7 +8,7 @@ describe("themes and settings", () => {
     expect(DEFAULT_SETTINGS.theme).toBe("ember");
     const j = THEMES.jungle.vars;
     expect(THEMES.jungle.label).toBe("Jungle");
-    expect([j.text, j.accent, j.bg3, j.button]).toEqual(["#ffffff", "#005500", "#00aa00", "#00ff7f"]);
+    expect([j.text, j.accent, j.bg3, j.button]).toEqual(["#ffffff", "#55ff00", "#00aa00", "#00ff7f"]);
     expect(contrastRatio(j.buttonText, j.button)).toBeGreaterThanOrEqual(4.5);
     expect(contrastRatio(THEMES.ember.vars.buttonText, THEMES.ember.vars.button)).toBeGreaterThanOrEqual(4.5);
     expect(BRAND).toEqual({ gold: "#D9A441", ember: "#E5573B" });
